@@ -20,7 +20,7 @@ terraform {
     }
     cosign = {
       source  = "chainguard-dev/cosign"
-      version = "0.5.23"
+      version = "0.5.29"
     }
   }
 }
